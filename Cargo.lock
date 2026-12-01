@@ -3435,7 +3435,7 @@ version = "0.4.0"
 dependencies = [
  "ab_glyph",
  "anyhow",
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "ed25519-dalek",
  "eframe",
