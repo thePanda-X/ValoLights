@@ -25,7 +25,7 @@ glow = "0.17.0"
 image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
 libloading = "0.9.1"
 log = "0.4.35"
-resvg = { version = "0.47.0", default-features = false }
+resvg = { version = "0.50.0", default-features = false }
 rfd = { version = "0.18.0", default-features = false }
 semver = "1.0.28"
 serde = { version = "1.0.229", features = ["derive"] }
